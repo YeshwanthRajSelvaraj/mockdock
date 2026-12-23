@@ -1,0 +1,5 @@
+200 files, 100 groups, 52.54 ms
+200 files, 100 groups, 44.90 ms
+200 files, 100 groups, 29.85 ms
+200 files, 100 groups, 45.45 ms
+200 files, 100 groups, 49.84 ms
