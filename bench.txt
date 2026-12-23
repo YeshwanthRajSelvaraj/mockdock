@@ -1,0 +1,9 @@
+goos: windows
+goarch: amd64
+pkg: github.com/YeshwanthRajSelvaraj/statuslite
+cpu: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+BenchmarkSummary-2   	     579	    613615 ns/op	    4048 B/op	     320 allocs/op
+BenchmarkSummary-2   	     674	    528000 ns/op	    4031 B/op	     320 allocs/op
+BenchmarkSummary-2   	     672	    497550 ns/op	    4032 B/op	     320 allocs/op
+PASS
+ok  	github.com/YeshwanthRajSelvaraj/statuslite	5.395s

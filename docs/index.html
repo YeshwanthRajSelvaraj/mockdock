@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StatusLite · Interactive demo</title>
+<style>
+:root{--accent:#05615b;--ink:#152332;--line:#d8e0e7;--muted:#526478;font:16px/1.55 system-ui,sans-serif;color:var(--ink);background:#f4f6f8}
+*{box-sizing:border-box}body{max-width:1120px;margin:auto;padding:0 4vw 48px}
+nav,footer,.row{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+nav,footer{justify-content:space-between;padding:22px 0;font-size:14px}nav{border-bottom:1px solid var(--line)}nav b{display:flex;align-items:center;gap:10px}nav b:before{content:'';width:19px;height:19px;border:6px solid var(--accent);border-radius:50% 50% 50% 0;transform:rotate(-20deg)}
+a{color:var(--accent);font-weight:650;text-underline-offset:4px}h1{font-size:clamp(38px,6vw,64px);letter-spacing:-.055em;line-height:1;margin:36px 0 14px}
+p,footer{color:var(--muted)}header p{max-width:760px;margin:0 0 26px;font-size:18px}
+.grid,.stats{display:grid;gap:16px;grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(auto-fit,minmax(128px,1fr));margin:18px 0}
+section,.stat{background:white;border:1px solid var(--line);border-radius:15px;padding:22px;min-width:0;box-shadow:0 4px 12px #12223305}
+h2{font-size:18px;letter-spacing:-.025em;margin:0 0 14px}label,.stat,small{display:block;font-size:13px;color:var(--muted);font-weight:600}
+.stat b{display:block;font-size:26px;color:var(--accent);letter-spacing:-.04em;overflow-wrap:anywhere}
+textarea,input,select,button{border:1px solid #c6d1db;background:white;padding:11px;border-radius:8px;max-width:100%;font:inherit;color:inherit}input,select{min-width:0}
+textarea,pre,code{font:14px/1.6 ui-monospace,Consolas,monospace}textarea,pre{width:100%;margin:8px 0;tab-size:2;white-space:pre-wrap;overflow-wrap:anywhere;overflow:auto;max-height:480px}
+pre{background:#122434;color:#e0eef8;padding:17px;border-radius:10px;min-height:100px}
+button{background:var(--accent);color:white;font-weight:650;cursor:pointer;border:0;padding:11px 18px}button:hover{filter:brightness(.88)}button:disabled{opacity:.5}button.alt{background:#e7edf2;color:var(--ink)}
+.row{margin:12px 0}.row input{flex:1}small{margin-top:10px}#error{color:#a22327;overflow-wrap:anywhere}.bar{background:var(--accent);height:10px;border-radius:5px;transition:width .25s}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:anywhere}footer{margin-top:18px;border-top:1px solid var(--line)}
+@media(max-width:720px){.grid{grid-template-columns:1fr}section,.stat{padding:14px}.row input{flex-basis:130px}}
+</style></head>
+<body><nav><b>StatusLite</b><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/statuslite">Source on GitHub ↗</a></nav>
+<header><h1>StatusLite</h1><p>Explore a simulated incident. Flip the checkout service offline, add checks and see the rolling success rate change.</p></header>
+<div role="alert" id="error"></div>
+<section><h2>Simulation controls</h2><div class="row"><button id="flip">Take checkout down</button><button id="tick" class="alt">Add 10 checks</button><button id="reset" class="alt">Reset</button></div><small>Sample data only. No network probes are sent.</small></section><div class="stats" id="stats"></div><section><h2>Last 100 checks · newest on the right</h2><div id="history"></div><small>Teal means up. Orange means down. Hover over any check for details.</small></section>
+<footer><span>Runs in your browser · MIT licensed</span><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/statuslite#benchmarks">Benchmark and methodology →</a></footer>
+<script>
+const el=id=>document.getElementById(id);
+function stats(obj){el("stats").replaceChildren(...Object.entries(obj).map(([k,v])=>{let s=document.createElement("div"),b=document.createElement("b");s.className="stat";s.textContent=k;b.textContent=v;s.append(b);return s}))}
+function safe(fn){return async()=>{el("error").textContent="";try{await fn()}catch(e){el("error").textContent=e.message}}}
+</script><script type="module">
+let historyData,up;
+function draw(){
+ el("history").replaceChildren();
+ const scores={};
+ for(const [name,checks] of Object.entries(historyData)){
+ scores[name]=checks.filter(Boolean).length+"%";
+ const title=document.createElement("p"),strip=document.createElement("div");
+ title.textContent=name+" · "+(checks.at(-1)?"Up":"Down");strip.style.cssText="display:flex;height:38px;gap:1px";
+ checks.forEach((ok,i)=>{const b=document.createElement("span");b.title="Check "+(i+1)+(ok?" up":" down");b.style.cssText="flex:1;background:"+(ok?"#08766c":"#c54713");strip.append(b)});
+ el("history").append(title,strip)
+ }
+ stats(scores);el("flip").textContent=up?"Take checkout down":"Restore checkout"
+}
+function advance(n){for(const [name,checks] of Object.entries(historyData)){checks.splice(0,n);checks.push(...Array(n).fill(name!=="Checkout"||up))}draw()}
+el("flip").onclick=()=>{up=!up;advance(1)};el("tick").onclick=()=>advance(10);
+el("reset").onclick=()=>{up=true;historyData={Catalog:Array(100).fill(true),Checkout:Array(100).fill(true),Search:Array(100).fill(true)};historyData.Search[52]=false;draw()};el("reset").click()
+</script></body></html>
