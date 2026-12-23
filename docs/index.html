@@ -19,7 +19,7 @@ button{background:var(--accent);color:white;font-weight:650;cursor:pointer;borde
 .row{margin:12px 0}.row input{flex:1}small{margin-top:10px}#error{color:#a22327;overflow-wrap:anywhere}.bar{background:var(--accent);height:10px;border-radius:5px;transition:width .25s}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:anywhere}footer{margin-top:18px;border-top:1px solid var(--line)}
 @media(max-width:720px){.grid{grid-template-columns:1fr}section,.stat{padding:14px}.row input{flex-basis:130px}}
 </style><script src="wasm_exec.js"></script></head>
-<body><nav><b>EnvCheck</b><a href="https://github.com/YeshwanthRajSelvaraj/envcheck">Source on GitHub ↗</a></nav>
+<body><nav><b>EnvCheck</b><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/envcheck">Source on GitHub ↗</a></nav>
 <header><h1>EnvCheck</h1><p>Compare two configuration files before deployment. Use synthetic examples here and keep real values in the local CLI.</p></header>
 <div role="alert" id="error"></div>
 <div class="grid"><section><h2>Required keys</h2><textarea aria-label="Template" id="a" rows="6">PORT=
@@ -28,7 +28,7 @@ MODE=</textarea></section><section><h2>Deployment settings</h2><textarea aria-la
 REGION=
 OWNER=demo</textarea></section></div>
 <div class="row"><button id="fix">Use valid example</button><label><input id="strict" type="checkbox" checked> Flag extra keys</label></div><section><h2>Configuration report</h2><pre id="out">Loading Go…</pre></section>
-<footer><span>Runs in your browser · MIT licensed</span><a href="https://github.com/YeshwanthRajSelvaraj/envcheck#benchmarks">Benchmark and methodology →</a></footer>
+<footer><span>Runs in your browser · MIT licensed</span><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/envcheck#benchmarks">Benchmark and methodology →</a></footer>
 <script>
 const el=id=>document.getElementById(id);
 function stats(obj){el("stats").replaceChildren(...Object.entries(obj).map(([k,v])=>{let s=document.createElement("div"),b=document.createElement("b");s.className="stat";s.textContent=k;b.textContent=v;s.append(b);return s}))}

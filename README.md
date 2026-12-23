@@ -2,14 +2,16 @@
 
 Compare two dotenv-style files. Catch missing, empty, duplicated and malformed assignments with an optional check for unknown keys.
 
-[**Try the live demo**](https://yeshwanthrajselvaraj.github.io/envcheck/) · [Download a release](https://github.com/YeshwanthRajSelvaraj/envcheck/releases/latest) · [Benchmarks](#benchmarks) · [MIT license](LICENSE)
+[**Try the live demo**](https://yeshwanthrajselvaraj.github.io/mockdock/envcheck/) · [Download a release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/envcheck-v0.1.0) · [Benchmarks](#benchmarks) · [MIT license](LICENSE)
 
 Toggle strict mode to see why OWNER is flagged, then load the valid example. The browser runs the same Go comparison code.
+
+This project lives on its own independent branch in the public [project collection](https://yeshwanthrajselvaraj.github.io/mockdock/labs/). Use the branch-specific clone command below.
 
 ## Quick start
 
 ```sh
-git clone https://github.com/YeshwanthRajSelvaraj/envcheck.git
+git clone --single-branch --branch envcheck https://github.com/YeshwanthRajSelvaraj/mockdock.git envcheck
 cd envcheck
 ```
 
@@ -53,4 +55,4 @@ One KEY=value assignment per line. Blank lines, full-line comments and an option
 
 ## Contributing
 
-[Open an issue](https://github.com/YeshwanthRajSelvaraj/envcheck/issues) with a minimal example and expected behavior. Use synthetic data. For a pull request, add a regression test and run the checks above. Keep real credentials, local data and generated build directories out of commits.
+[Open an issue](https://github.com/YeshwanthRajSelvaraj/mockdock/issues) with a minimal example and expected behavior. Use synthetic data. For a pull request, add a regression test and run the checks above. Keep real credentials, local data and generated build directories out of commits.
