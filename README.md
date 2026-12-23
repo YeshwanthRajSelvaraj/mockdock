@@ -2,14 +2,16 @@
 
 Inspect exported PostgreSQL EXPLAIN JSON in a React viewer or summarize it using a dependency-free Python CLI.
 
-[**Try the live demo**](https://yeshwanthrajselvaraj.github.io/queryscope/) · [Download a release](https://github.com/YeshwanthRajSelvaraj/queryscope/releases/latest) · [Benchmarks](#benchmarks) · [MIT license](LICENSE)
+[**Try the live demo**](https://yeshwanthrajselvaraj.github.io/mockdock/queryscope/) · [Download a release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/queryscope-v0.1.0) · [Benchmarks](#benchmarks) · [MIT license](LICENSE)
 
 The sample sequential scan produced 10.5 times its estimated rows. Sort by time and compare the inner index scan against its parent.
+
+This project lives on its own independent branch in the public [project collection](https://yeshwanthrajselvaraj.github.io/mockdock/labs/). Use the branch-specific clone command below.
 
 ## Quick start
 
 ```sh
-git clone https://github.com/YeshwanthRajSelvaraj/queryscope.git
+git clone --single-branch --branch queryscope https://github.com/YeshwanthRajSelvaraj/mockdock.git queryscope
 cd queryscope
 ```
 
@@ -51,4 +53,4 @@ No database connection or statement execution. Paste sanitized plans only. Timin
 
 ## Contributing
 
-[Open an issue](https://github.com/YeshwanthRajSelvaraj/queryscope/issues) with a minimal example and expected behavior. Use synthetic data. For a pull request, add a regression test and run the checks above. Keep real credentials, local data and generated build directories out of commits.
+[Open an issue](https://github.com/YeshwanthRajSelvaraj/mockdock/issues) with a minimal example and expected behavior. Use synthetic data. For a pull request, add a regression test and run the checks above. Keep real credentials, local data and generated build directories out of commits.

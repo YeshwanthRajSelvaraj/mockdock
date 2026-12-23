@@ -19,11 +19,11 @@ button{background:var(--accent);color:white;font-weight:650;cursor:pointer;borde
 .row{margin:12px 0}.row input{flex:1}small{margin-top:10px}#error{color:#a22327;overflow-wrap:anywhere}.bar{background:var(--accent);height:10px;border-radius:5px;transition:width .25s}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:anywhere}footer{margin-top:18px;border-top:1px solid var(--line)}
 @media(max-width:720px){.grid{grid-template-columns:1fr}section,.stat{padding:14px}.row input{flex-basis:130px}}
 </style></head>
-<body><nav><b>QueryScope</b><a href="https://github.com/YeshwanthRajSelvaraj/queryscope">Source on GitHub ↗</a></nav>
+<body><nav><b>QueryScope</b><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queryscope">Source on GitHub ↗</a></nav>
 <header><h1>QueryScope</h1><p>Read a PostgreSQL execution plan. Compare row estimates against actual rows, then sort by time to investigate expensive operators.</p></header>
 <div role="alert" id="error"></div>
 <div id="app"></div>
-<footer><span>Runs in your browser · MIT licensed</span><a href="https://github.com/YeshwanthRajSelvaraj/queryscope#benchmarks">Benchmark and methodology →</a></footer>
+<footer><span>Runs in your browser · MIT licensed</span><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/queryscope#benchmarks">Benchmark and methodology →</a></footer>
 <script>
 const el=id=>document.getElementById(id);
 function stats(obj){el("stats").replaceChildren(...Object.entries(obj).map(([k,v])=>{let s=document.createElement("div"),b=document.createElement("b");s.className="stat";s.textContent=k;b.textContent=v;s.append(b);return s}))}
