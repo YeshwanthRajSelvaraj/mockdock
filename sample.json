@@ -1,0 +1,27 @@
+[
+  {
+    "Plan": {
+      "Node Type": "Nested Loop",
+      "Plan Rows": 40,
+      "Actual Rows": 420,
+      "Actual Total Time": 23.8,
+      "Actual Loops": 1,
+      "Plans": [
+        {
+          "Node Type": "Seq Scan",
+          "Plan Rows": 10,
+          "Actual Rows": 105,
+          "Actual Total Time": 14.8,
+          "Actual Loops": 1
+        },
+        {
+          "Node Type": "Index Scan",
+          "Plan Rows": 4,
+          "Actual Rows": 4,
+          "Actual Total Time": 0.07,
+          "Actual Loops": 105
+        }
+      ]
+    }
+  }
+]

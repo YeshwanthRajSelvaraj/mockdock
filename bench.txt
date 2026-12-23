@@ -1,0 +1,5 @@
+100 x 1000 nodes in 1465.23 ms
+100 x 1000 nodes in 1276.59 ms
+100 x 1000 nodes in 933.06 ms
+100 x 1000 nodes in 775.09 ms
+100 x 1000 nodes in 788.08 ms
