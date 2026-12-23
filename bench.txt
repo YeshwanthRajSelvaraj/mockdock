@@ -1,0 +1,10 @@
+?   	github.com/YeshwanthRajSelvaraj/mockdock	[no test files]
+goos: windows
+goarch: amd64
+pkg: github.com/YeshwanthRajSelvaraj/mockdock/mock
+cpu: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+BenchmarkReply-8   	 1403310	       457.4 ns/op	      64 B/op	       2 allocs/op
+BenchmarkReply-8   	 1517654	       235.0 ns/op	      64 B/op	       2 allocs/op
+BenchmarkReply-8   	 1785964	       193.3 ns/op	      64 B/op	       2 allocs/op
+PASS
+ok  	github.com/YeshwanthRajSelvaraj/mockdock/mock	3.503s
