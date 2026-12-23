@@ -56,3 +56,7 @@ Supports GET, POST, PUT, PATCH and DELETE. Uses the lowest numeric 2xx response 
 ## Contributing
 
 [Open an issue](https://github.com/YeshwanthRajSelvaraj/mockdock/issues) with a minimal example and expected behavior. Use synthetic data. For a pull request, add a regression test and run the checks above. Keep real credentials, local data and generated build directories out of commits.
+
+## Other open-source tools
+
+[Explore all the demos, source branches and releases](https://yeshwanthrajselvaraj.github.io/mockdock/labs/). The main branch contains MockDock and the shared static demo site. Each additional tool has a standalone source tree on its own branch.
