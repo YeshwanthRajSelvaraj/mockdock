@@ -1,0 +1,10 @@
+?   	github.com/YeshwanthRajSelvaraj/envcheck	[no test files]
+goos: windows
+goarch: amd64
+pkg: github.com/YeshwanthRajSelvaraj/envcheck/check
+cpu: 11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+BenchmarkCompare-8   	     100	  10717370 ns/op	  250955 B/op	      46 allocs/op
+BenchmarkCompare-8   	     100	   6881097 ns/op	  250916 B/op	      46 allocs/op
+BenchmarkCompare-8   	     100	   6407342 ns/op	  250981 B/op	      46 allocs/op
+PASS
+ok  	github.com/YeshwanthRajSelvaraj/envcheck/check	5.284s
