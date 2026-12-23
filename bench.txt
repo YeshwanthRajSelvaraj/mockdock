@@ -1,0 +1,6 @@
+v24.15.0
+7500 ticks, 100000 delivered, 20000 retries, 112.53 ms
+7500 ticks, 100000 delivered, 20000 retries, 61.76 ms
+7500 ticks, 100000 delivered, 20000 retries, 45.91 ms
+7500 ticks, 100000 delivered, 20000 retries, 32.28 ms
+7500 ticks, 100000 delivered, 20000 retries, 43.26 ms
