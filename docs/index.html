@@ -19,11 +19,11 @@ button{background:var(--accent);color:white;font-weight:650;cursor:pointer;borde
 .row{margin:12px 0}.row input{flex:1}small{margin-top:10px}#error{color:#a22327;overflow-wrap:anywhere}.bar{background:var(--accent);height:10px;border-radius:5px;transition:width .25s}table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:10px;text-align:left;border-bottom:1px solid var(--line);overflow-wrap:anywhere}footer{margin-top:18px;border-top:1px solid var(--line)}
 @media(max-width:720px){.grid{grid-template-columns:1fr}section,.stat{padding:14px}.row input{flex-basis:130px}}
 </style></head>
-<body><nav><b>FileTwin</b><a href="https://github.com/YeshwanthRajSelvaraj/filetwin">Source on GitHub ↗</a></nav>
+<body><nav><b>FileTwin</b><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/filetwin">Source on GitHub ↗</a></nav>
 <header><h1>FileTwin</h1><p>Find files with identical contents even when their names differ. This preview compares bytes locally and never changes your files.</p></header>
 <div role="alert" id="error"></div>
 <section><div class="row"><input type="file" id="files" aria-label="Select multiple files" multiple><button id="example">Try sample files</button></div><small>Choose up to 60 files totaling 12 MiB. Use the Rust CLI for directories.</small></section><div id="stats" class="stats"></div><section><h2>Duplicate groups</h2><pre id="result"></pre><small>Logical bytes count every extra copy. Actual storage savings depend on filesystem behavior.</small></section>
-<footer><span>Runs in your browser · MIT licensed</span><a href="https://github.com/YeshwanthRajSelvaraj/filetwin#benchmarks">Benchmark and methodology →</a></footer>
+<footer><span>Runs in your browser · MIT licensed</span><a href="https://github.com/YeshwanthRajSelvaraj/mockdock/tree/filetwin#benchmarks">Benchmark and methodology →</a></footer>
 <script>
 const el=id=>document.getElementById(id);
 function stats(obj){el("stats").replaceChildren(...Object.entries(obj).map(([k,v])=>{let s=document.createElement("div"),b=document.createElement("b");s.className="stat";s.textContent=k;b.textContent=v;s.append(b);return s}))}

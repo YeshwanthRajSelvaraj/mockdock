@@ -2,14 +2,16 @@
 
 A read-only Rust directory scanner that groups files by exact byte equality. No deletion command is provided.
 
-[**Try the live demo**](https://yeshwanthrajselvaraj.github.io/filetwin/) · [Download a release](https://github.com/YeshwanthRajSelvaraj/filetwin/releases/latest) · [Benchmarks](#benchmarks) · [MIT license](LICENSE)
+[**Try the live demo**](https://yeshwanthrajselvaraj.github.io/mockdock/filetwin/) · [Download a release](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/tag/filetwin-v0.1.0) · [Benchmarks](#benchmarks) · [MIT license](LICENSE)
 
 The browser demo implements byte comparison in JavaScript on selected files, independently of the CLI. Two sample files have equal length but different contents.
+
+This project lives on its own independent branch in the public [project collection](https://yeshwanthrajselvaraj.github.io/mockdock/labs/). Use the branch-specific clone command below.
 
 ## Quick start
 
 ```sh
-git clone https://github.com/YeshwanthRajSelvaraj/filetwin.git
+git clone --single-branch --branch filetwin https://github.com/YeshwanthRajSelvaraj/mockdock.git filetwin
 cd filetwin
 ```
 
@@ -49,4 +51,4 @@ Equal-size buckets with many different files can take quadratic comparisons. Sca
 
 ## Contributing
 
-[Open an issue](https://github.com/YeshwanthRajSelvaraj/filetwin/issues) with a minimal example and expected behavior. Use synthetic data. For a pull request, add a regression test and run the checks above. Keep real credentials, local data and generated build directories out of commits.
+[Open an issue](https://github.com/YeshwanthRajSelvaraj/mockdock/issues) with a minimal example and expected behavior. Use synthetic data. For a pull request, add a regression test and run the checks above. Keep real credentials, local data and generated build directories out of commits.
