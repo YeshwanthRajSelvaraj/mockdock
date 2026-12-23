@@ -8,6 +8,17 @@ Change the order in the demo and send GET /orders/42. Switch to DELETE to trigge
 
 ## Quick start
 
+With Go 1.26 and your Go bin directory on PATH, install from the Go module proxy and download the [example specification](https://github.com/YeshwanthRajSelvaraj/mockdock/releases/download/v0.1.0/example.json).
+
+```sh
+go install github.com/YeshwanthRajSelvaraj/mockdock@v0.1.0
+mockdock -spec example.json
+```
+
+Open http://127.0.0.1:8080/orders/42 and stop the server with Ctrl+C.
+
+## Build from source
+
 ```sh
 git clone https://github.com/YeshwanthRajSelvaraj/mockdock.git
 cd mockdock
