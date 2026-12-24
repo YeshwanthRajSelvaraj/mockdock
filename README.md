@@ -71,3 +71,7 @@ Supports GET, POST, PUT, PATCH and DELETE. Uses the lowest numeric 2xx response 
 ## Other open-source tools
 
 [Explore all the demos, source branches and releases](https://yeshwanthrajselvaraj.github.io/mockdock/labs/). The main branch contains MockDock and the shared static demo site. Each additional tool has a standalone source tree on its own branch.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
